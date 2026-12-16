@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NagarPulse Civic · Report. Track. Verify.</title>
+<meta name="description" content="NagarPulse Civic: a civic complaint reporting, tracking and verification platform. Complaints close only when the citizen confirms the fix. Team 6, Business Model Innovation IA3, Woxsen University.">
+<meta property="og:title" content="NagarPulse Civic">
+<meta property="og:description" content="Your City. Your Voice. Our India. Report, track and verify civic problems.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="tri"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="img/mark.png" alt="NagarPulse Civic logo" width="240" height="240">
+      <span class="brand-name">Nagar<b>Pulse</b> Civic<small>Your City. Your Voice. Our India.</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#problem">Problem</a>
+      <a href="#venture">Venture</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#model">Business model</a>
+      <a href="#feasibility">Feasibility</a>
+      <a href="#team">Team</a>
+    </nav>
+    <a class="btn btn-saffron btn-sm" href="app.html">Try the demo →</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Team 6 · Tech for Social Good</span>
+      <h1>Complaints don't end at <span class="s">"resolved"</span>.<br>They end when <em>you confirm the fix.</em></h1>
+      <p class="lede">NagarPulse Civic lets residents report potholes, garbage and broken streetlights with a photo and GPS location, track every step, and close the complaint only when the work is actually done. Ward offices get located, de-duplicated complaints and a hotspot dashboard.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="app.html">Report an issue in the demo</a>
+        <a class="btn btn-ghost" href="#venture">How it works</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>79%</b><span>of complainants got no updates unless they chased</span></div>
+        <div><b>96%</b><span>want to reopen a complaint that wasn't fixed</span></div>
+        <div><b>77.8%</b><span>would definitely use a digital platform</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="hero-logo"><img src="img/logo.webp" alt="NagarPulse Civic: Your City. Your Voice. Our India." width="978" height="332"></div>
+      <div class="hero-strip"><span>📣 Report issues</span><span>✓ Track progress</span><span>🤝 Build a better India</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="block alt" id="problem">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">The problem</span>
+      <h2>Everyone sees the pothole. Nobody can see what happens next.</h2>
+      <p>Once a resident complains, there is rarely a clear answer to three questions: who is responsible, what is happening, and has it actually been fixed?</p>
+    </div>
+    <div class="news">
+      <article class="paper-clip">
+        <span class="stamp">Our headline</span>
+        <div class="src"><span>Telangana Today</span><span>21 October 2026</span></div>
+        <h3>Jalpally residents flag civic woes nearly a year after GHMC merger</h3>
+        <ul>
+          <li>Poor street lighting across several localities</li>
+          <li>No sewer network: households still rely on septic tanks</li>
+          <li>Unpaved, damaged roads that are hard to use in the rain</li>
+          <li>Irregular garbage collection, with some piles being burned</li>
+        </ul>
+        <p class="note" style="margin-top:14px">Officials blamed a shortage of electricity poles, but residents only heard that once the problem was in the news.</p>
+      </article>
+      <div class="news-side">
+        <div class="mini-news"><span>Telangana Today · 14 Nov 2026</span><b>Old City residents suffer as garbage piles up amid lack of bins</b></div>
+        <div class="mini-news"><span>Times of India · 31 Oct 2026</span><b>11,106 civic complaints pending ahead of Diwali in Jaipur</b></div>
+        <div class="mini-news"><span>Times of India · 14 Nov 2026</span><b>Power cuts, dirty water &amp; garbage piles dampen festive cheer in Noida and Ghaziabad</b></div>
+        <div class="mini-news"><span>Deccan Chronicle · 3 Apr 2023</span><b>GHMC closes plaints without resolving issue</b></div>
+      </div>
+    </div>
+    <div class="gap-callout">
+      <div class="big">~80%</div>
+      <p>Gurugram's 24-hour grievance portal marked <b>3,332 of 4,157 complaints</b> as resolved, yet faced public criticism over delays and incomplete fixes (Hindustan Times, 29 Oct 2026). <b>A complaint marked "resolved" on a portal is not the same as a problem fixed on the ground.</b></p>
+    </div>
+
+    <div style="margin-top:56px">
+      <h3 style="font-size:22px;color:var(--navy-deep);margin-bottom:16px">Who it's for</h3>
+      <div class="table-wrap">
+        <table class="seg-table">
+          <thead><tr><th>Segment</th><th>Who they are</th><th>Role in the model</th></tr></thead>
+          <tbody>
+            <tr><td>Residents <span class="chip green">Users</span></td><td>Households, commuters and shopkeepers in GHMC wards, starting with newly merged areas such as Jalpally</td><td>Report, track and confirm fixes. Free to use.</td></tr>
+            <tr><td>Resident Welfare Associations</td><td>Apartment and colony associations already raising civic issues for members</td><td>Main channel to reach residents; help members report and follow up</td></tr>
+            <tr><td>Municipal bodies &amp; ward offices <span class="chip navy">Payers</span></td><td>GHMC ward offices, Smart City SPVs, other urban local bodies</td><td>Pay a per-ward licence; resolve the complaints</td></tr>
+            <tr><td>Funders &amp; backers</td><td>Corporate CSR teams, civic NGOs, innovation and Smart City grant programmes</td><td>Fund pilots in specific wards or focus areas</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pains">
+        <div class="card pain"><h4>🏠 Residents</h4><ul>
+          <li>Don't know where or whom to report to (40.7%)</li>
+          <li>Delays in resolving complaints (40.7%)</li>
+          <li>Complicated procedures, no proper response (33.3% each)</li>
+          <li>Complaints closed without the work being done, with no easy way to challenge it</li></ul></div>
+        <div class="card pain"><h4>🏘️ RWAs</h4><ul>
+          <li>Chase the same complaint for many households by phone and visits</li>
+          <li>No shared record of what was reported and when</li></ul></div>
+        <div class="card pain"><h4>🏛️ Ward officials <span class="assume">· working assumptions</span></h4><ul>
+          <li>Complaints arrive without a clear location or photo</li>
+          <li>The same problem is reported several times</li>
+          <li>Complaints land with the wrong department</li>
+          <li>No simple view of which streets keep generating complaints</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VENTURE -->
+<section class="block" id="venture">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">The venture</span>
+      <h2>From "I saw a problem" to "I confirmed it was fixed".</h2>
+      <p>A resident photographs the problem, the location is captured by GPS, and the complaint gets a unique ID and is routed to the responsible department. What makes NagarPulse different is what happens at the end.</p>
+    </div>
+    <div class="flow">
+      <div class="flow-step"><div class="n" style="background:var(--saffron)">1</div><h3>Report</h3><p>Photo, GPS location and category. App, WhatsApp, or assisted by an RWA volunteer.</p></div>
+      <div class="flow-step"><div class="n" style="background:var(--navy)">2</div><h3>Route</h3><p>Unique complaint ID, sent to the right department. Duplicates nearby are merged.</p></div>
+      <div class="flow-step"><div class="n" style="background:var(--navy-2)">3</div><h3>Track</h3><p>Updates at every stage, or only major ones: the citizen chooses.</p></div>
+      <div class="flow-step key"><div class="n" style="background:var(--green)">4</div><h3>Verify or reopen</h3><p>Closed only after the citizen confirms the fix. Not fixed? Reopen with a photo.</p></div>
+      <div class="flow-step key"><div class="n" style="background:var(--red)">5</div><h3>Escalate</h3><p>Complaints open past their time limit escalate automatically to the next level.</p></div>
+    </div>
+
+    <div class="layer">
+      <div class="layer-box mycure"><h4>GHMC MyCURE (already exists, free)</h4><ul><li>Lodge complaints with photos</li><li>Check status</li><li>Officers can close or reject a complaint on their own</li></ul></div>
+      <div class="layer-plus">+</div>
+      <div class="layer-box np"><h4>NagarPulse: the accountability layer on top</h4><ul><li>Forwards complaints into official channels where possible</li><li>Citizen verification before closure, reopen with evidence</li><li>Automatic escalation timers</li><li>Ward dashboard of hotspots and duplicates</li></ul></div>
+    </div>
+    <p class="note">We are not competing with MyCURE. NagarPulse is designed to work alongside it.</p>
+  </div>
+</section>
+
+<!-- INNOVATION -->
+<section class="block alt" id="innovation">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">Innovation rationale</span>
+      <h2>A trust problem that existing portals leave open.</h2>
+      <p>The reporting features aren't new. The business model and the closure rule are.</p>
+    </div>
+    <div class="innov">
+      <div class="card top-s"><h3>Business model</h3><p>B2G2C platform: free for citizens, funded by per-ward municipal licences, CSR and grants.</p></div>
+      <div class="card top-n"><h3>Process</h3><p>Submit, route, track and close, with the citizen confirming closure.</p></div>
+      <div class="card top-g"><h3>Social</h3><p>Residents and RWAs take an active role in highlighting local problems.</p></div>
+      <div class="card top-n"><h3>Technology</h3><p>GPS, photo/video uploads, notifications and basic data analysis.</p></div>
+      <div class="card top-s"><h3>Product</h3><p>A mobile app and website for reporting and following civic issues.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EVIDENCE -->
+<section class="block" id="evidence">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">Field evidence</span>
+      <h2>27 residents told us the real frustration starts after the complaint.</h2>
+      <p>NagarPulse Civic Citizen Survey · Google Forms shared through WhatsApp groups · 15–16 December 2026 · 10 questions.</p>
+    </div>
+    <div class="ev-grid">
+      <div class="card">
+        <h3>Civic problems residents observe</h3>
+        <div class="bars" id="probBars"></div>
+        <h3 style="margin-top:28px">Difficulties faced while reporting</h3>
+        <div class="bars" id="diffBars"></div>
+        <p class="note">Multiple selection; percentages use 27 as the denominator.</p>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><b style="color:var(--saffron)">44.4%</b><span>had never reported a civic problem</span></div>
+        <div class="stat"><b style="color:var(--navy)">1 of 27</b><span>had ever used an app or website to report</span></div>
+        <div class="stat"><b style="color:var(--red)">15 of 19</b><span>who complained never got updates, or only after chasing</span></div>
+        <div class="stat"><b style="color:var(--navy)">85.2%</b><span>want notifications at every stage or for major updates</span></div>
+        <div class="stat"><b style="color:var(--navy)">81.5%</b><span>value GPS location and a unique complaint ID</span></div>
+        <div class="stat"><b style="color:var(--green)">77.8%</b><span>would definitely use a digital platform; 18.5% maybe; 0% no</span></div>
+        <div class="stat hl" style="grid-column:1/-1"><b>26 of 27</b><span>want to reopen a complaint that wasn't actually resolved, and 11 of them want reopening backed by evidence. This is our strongest signal because it points to a specific frustration, so it became the core of the product.</span></div>
+      </div>
+    </div>
+
+    <div class="hyp">
+      <h3 style="font-size:22px;color:var(--navy-deep);margin-bottom:16px">What we tested, and what we still have to</h3>
+      <div class="table-wrap">
+        <table class="seg-table">
+          <thead><tr><th>Hypothesis</th><th>Evidence</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>H1 · Citizens want digital reporting</td><td>77.8% definitely interested; 81.5% value GPS and complaint IDs</td><td><span class="chip green">Supported (initial)</span></td></tr>
+            <tr><td>H2 · Citizens want transparency &amp; tracking</td><td>79% of complainants lack regular updates; 85.2% want notifications; 96% want reopening</td><td><span class="chip green">Supported (initial)</span></td></tr>
+            <tr><td>H3 · Ward offices need organised complaints</td><td>Citizen answers show the gap, but officials were not surveyed</td><td><span class="chip amber">Not yet tested</span></td></tr>
+            <tr><td>H4 · Institutions will pay</td><td>Not covered by the citizen survey</td><td><span class="chip amber">Not yet tested</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Limitations: convenience sample shared through WhatsApp; locality wasn't recorded, so we can't confirm how many respondents live in the pilot ward. Feature questions (Q5–Q9) are read as preferences, not proof of demand.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section class="block alt" id="model">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">Business model</span>
+      <h2>From a broad complaint app to a focused B2G2C accountability platform.</h2>
+      <p>Free for citizens, paid for by municipalities, with pilots backed by CSR and grants. Switch between the canvas before and after validation.</p>
+    </div>
+    <div class="bmc-tabs" role="tablist">
+      <button class="on" data-v="rev">Revised (after survey)</button>
+      <button data-v="init">Initial</button>
+    </div>
+    <div class="bmc" id="bmc"></div>
+    <div class="legend-line" id="bmcLegend"><span class="new">Green = new after validation</span><span class="cut">Struck = dropped</span></div>
+
+    <div class="changes">
+      <h3 style="font-size:22px;color:var(--navy-deep);margin:44px 0 16px">What changed and why</h3>
+      <div class="table-wrap">
+        <table class="seg-table">
+          <thead><tr><th>Area</th><th>Initial</th><th>Revised</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>Core differentiator</td><td>Optional resolution confirmation</td><td>Mandatory citizen verification, reopen option, auto-escalation</td><td>26 of 27 want to reopen unresolved complaints; portals have been criticised for closing complaints without the work done.</td></tr>
+            <tr><td>Revenue model</td><td>Six sources incl. advertising &amp; sponsorships</td><td>Per-ward municipal licence, backed by CSR &amp; grants</td><td>Residents won't pay to report potholes. A few clear sources are easier to sell and test. (H4 still to test.)</td></tr>
+            <tr><td>Citizen rewards</td><td>Coupons and vouchers</td><td>Dropped</td><td>Could encourage fake or duplicate complaints, add cost, and nobody asked for them.</td></tr>
+            <tr><td>Updates</td><td>Generic status updates</td><td>Every stage or major only, user's choice</td><td>79% of complainants get no regular updates; 85.2% want notifications.</td></tr>
+            <tr><td>Channels</td><td>App, website, social media</td><td>RWAs as main channel, plus WhatsApp reporting</td><td>44.4% have never reported and only 1 of 27 used an app, so people need help to start.</td></tr>
+            <tr><td>Municipal value</td><td>Organised reports</td><td>Operational tool: hotspots, duplicates filtered, routed tickets</td><td>If officers see it as extra work or criticism they'll avoid it. (H3 still to test.)</td></tr>
+            <tr><td>Pilot scope</td><td>One ward, all categories</td><td>Jalpally ward, potholes &amp; garbage first</td><td>Potholes (70.4%) and garbage (59.3%) were the most reported. A focused pilot proves faster.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEASIBILITY -->
+<section class="block" id="feasibility">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">Feasibility &amp; economics</span>
+      <h2>One paying ward covers the pilot's running costs.</h2>
+      <p>Planning assumptions from the report, to be confirmed with vendors and municipal officials. Move the sliders to see how the model scales.</p>
+    </div>
+    <div class="econ">
+      <div class="card econ-in">
+        <div class="field"><label for="wards">Paying wards <output id="oW"></output></label><input type="range" id="wards" min="1" max="30" value="5"></div>
+        <div class="field"><label for="price">Licence per ward / month <output id="oP"></output></label><input type="range" id="price" min="10000" max="50000" step="1000" value="25000"></div>
+        <div class="field"><label for="build">One-time build cost <output id="oB"></output></label><input type="range" id="build" min="150000" max="200000" step="5000" value="175000"></div>
+        <p class="note" style="margin:0">Running cost modelled as ₹12,500 + ₹7,500 per ward a month, which matches the report's two data points: about ₹20,000 for one ward and about ₹50,000 for five (hosting, maps, SMS/WhatsApp, field coordination).</p>
+      </div>
+      <div class="econ-out">
+        <div class="kpis">
+          <div><b id="kRev"></b><span>revenue / month</span></div>
+          <div><b id="kCost"></b><span>running cost / month</span></div>
+          <div><b id="kPay"></b><span>to recover build cost</span></div>
+        </div>
+        <div class="econ-chart" id="chart"></div>
+        <div class="econ-legend"><span><i style="background:var(--green)"></i>Revenue</span><span><i style="background:var(--saffron)"></i>Running cost</span><span>1 → 30 wards</span></div>
+        <div class="econ-verdict" id="verdict"></div>
+      </div>
+    </div>
+    <div class="flywheel"><span>Free citizen access</span><em>→</em><span>More &amp; better complaints</span><em>→</em><span>Better data for officials</span><em>→</em><span>Institutional partnerships</span><em>→</em><span>Revenue</span></div>
+
+    <h3 style="font-size:22px;color:var(--navy-deep);margin:56px 0 18px">Risks and how we handle them</h3>
+    <div class="risks">
+      <div class="risk"><b>GHMC already has a free app (MyCURE)</b><span>Municipalities may see no reason to pay for another platform.</span><em>→ Position as an accountability layer that forwards into MyCURE; prove it in a CSR- or grant-funded pilot first</em></div>
+      <div class="risk"><b>Slow government procurement</b><span>Revenue may take many months.</span><em>→ Fund the first pilot via CSR, Smart City grant or incubator; sell licences after results</em></div>
+      <div class="risk"><b>Low citizen adoption</b><span>44.4% have never reported anything.</span><em>→ Onboard through RWA WhatsApp groups; assisted reporting by RWA volunteers</em></div>
+      <div class="risk"><b>Ward-office cooperation</b><span>Complaints may not reach or be acted on by departments.</span><em>→ MoU with one ward office before launch; forward manually until integration</em></div>
+      <div class="risk"><b>Fake or duplicate complaints</b><span>Officials lose trust in the data.</span><em>→ Photo + GPS required; merge duplicates by location; no rewards</em></div>
+      <div class="risk"><b>Trust</b><span>Citizens leave if complaints stay unresolved.</span><em>→ Transparent status, verification before closure, reopen option</em></div>
+      <div class="risk"><b>Data privacy</b><span>Photos and locations may expose personal details.</span><em>→ Collect the minimum, store securely, publish only anonymised aggregates</em></div>
+      <div class="risk"><b>Technical failures</b><span>GPS or app errors affect reporting.</span><em>→ Manual location correction; WhatsApp as backup channel</em></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="block alt" id="roadmap">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">Scaling pathway</span>
+      <h2>One ward first. Then the same accountability layer, city by city.</h2>
+      <p>Pending complaints and unverified closures are reported in Gurugram, Jaipur, Noida and Ghaziabad too, which suggests a national market.</p>
+    </div>
+    <div class="road">
+      <div class="stage"><div class="n">1</div><h3>Pilot</h3><div class="sc">Jalpally ward</div><p>Potholes and garbage; test reporting, routing, tracking and verification.</p></div>
+      <div class="stage"><div class="n">2</div><h3>Local expansion</h3><div class="sc">Neighbouring wards</div><p>Add streetlights, drainage and water; improve from pilot feedback.</p></div>
+      <div class="stage"><div class="n">3</div><h3>City-wide</h3><div class="sc">All GHMC wards</div><p>City-level licence; automated routing linked with GHMC systems.</p></div>
+      <div class="stage"><div class="n">4</div><h3>Other cities</h3><div class="sc">Telangana → Smart Cities</div><p>Licensing to urban local bodies; AI categorisation and analytics.</p></div>
+    </div>
+    <div class="kpi-list">
+      <span class="chip navy">Active users</span><span class="chip navy">Complaints received</span><span class="chip navy">% routed correctly</span><span class="chip navy">Time to first update</span><span class="chip green">% with verified outcome</span><span class="chip saffron">Reopen rate</span><span class="chip navy">Citizen satisfaction</span><span class="chip navy">Paying wards</span>
+    </div>
+    <h3 style="font-size:22px;color:var(--navy-deep);margin:48px 0 0">Readiness: early validation stage. Before launch we need to…</h3>
+    <div class="next-steps">
+      <div><span class="box"></span>Build a basic prototype: registration, photo, GPS, tracking, reopening</div>
+      <div><span class="box"></span>Test it with at least five residents</div>
+      <div><span class="box"></span>Meet the Jalpally ward office and agree a pilot</div>
+      <div><span class="box"></span>Approach CSR teams and incubators to fund it</div>
+      <div><span class="box"></span>Test pricing with municipal customers</div>
+      <div><span class="box"></span>Run the pilot; measure resolution times and verification rates</div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="block" id="team">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="eyebrow">Team 6 · MBA GM (Tigers) · Woxsen University</span>
+      <h2>Who did what.</h2>
+      <p>Business Model Innovation · Internal Assessment 3 · Submitted to Prof. Somdutta Banerjee. All members contributed to survey design and distribution.</p>
+    </div>
+    <div class="team-grid" id="teamGrid"></div>
+
+    <div class="sources">
+      <h3 style="font-size:18px;color:var(--navy-deep);margin-bottom:12px">Sources</h3>
+      <ol>
+        <li>Jalpally residents flag civic woes nearly a year after GHMC merger <span>· Telangana Today, 21 Oct 2026</span></li>
+        <li>Hyderabad: Old City residents suffer as garbage piles up amid lack of bins <span>· Telangana Today, 14 Nov 2026</span></li>
+        <li>GHMC launches MyCURE app for faster civic grievance redressal <span>· Telangana Today, 18 Feb 2026</span></li>
+        <li>GHMC closes plaints without resolving issue <span>· Deccan Chronicle, 3 Apr 2023</span></li>
+        <li>MCG's 24-hour grievance redressal portal faces flak over delays, incomplete fixes <span>· Hindustan Times, 29 Oct 2026</span></li>
+        <li>11,106 civic complaints pending ahead of Diwali in Jaipur <span>· Times of India, 31 Oct 2026</span></li>
+        <li>Power cuts, dirty water &amp; garbage piles dampen festive cheer in Noida and Ghaziabad <span>· Times of India, 14 Nov 2026</span></li>
+      </ol>
+    </div>
+
+    <div class="cta-band" style="margin-top:56px">
+      <div><h2>See the full loop in two minutes.</h2><p>Report a pothole as a resident, fix it as the ward office, then verify it or reopen it.</p></div>
+      <a class="btn btn-saffron" href="app.html">Open the demo →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand"><img class="brand-mark" src="img/mark.png" alt="" width="240" height="240" style="width:30px;height:30px"><span class="brand-name" style="font-size:15px">Nagar<b>Pulse</b> Civic</span></div>
+    <div>Student project · Business Model Innovation IA3 · The demo uses sample data and is not connected to GHMC.</div>
+  </div>
+</footer>
+
+<script>
+const team = [
+  ["N. Haroska Reddy", "26WU0201324", "Executive summary; Problem definition & customer context", "#163a73"],
+  ["Saransh Sinha", "26WU0201237", "Venture concept & innovation; Initial Business Model Canvas", "#ee7d1b"],
+  ["Madupathi Shivanath Swamy", "26WU0201137", "Value proposition & assumptions; Validation design & field evidence", "#2e9b45"],
+  ["Aniruddh Rai", "26WU0201027", "Revised Business Model Canvas & changes", "#6650a8"],
+  ["Nalla Manikanth Reddy", "26WU0201168", "Feasibility, risks & scalability", "#c2412d"],
+  ["Matteddu Balaji", "26WU0201146", "Conclusion & reflection", "#1f4f96"],
+  ["Krovi Tejomayee Swathi", "26WU0201123", "Editing, consistency review & proofreading", "#d66a0d"],
+  ["Tiwari Divesh Santosh", "26WU0201288", "Editing, consistency review & proofreading", "#23833a"]
+];
+const initials = n => n.replace(/^N\. /, "N ").split(" ").filter(w => w.length > 1 || /^[A-Z]$/.test(w)).slice(0, 2).map(w => w[0]).join("");
+document.getElementById("teamGrid").innerHTML = team.map(([n, r, d, c]) =>
+  `<div class="member"><div class="avatar" style="background:${c}">${initials(n)}</div><b>${n}</b><span class="roll">${r}</span><div class="did">${d}</div></div>`).join("");
+
+const bars = (id, rows, cls = "") => document.getElementById(id).innerHTML = rows.map(([l, n]) =>
+  `<div class="bar-row"><span>${l}</span><div class="track"><div class="fill ${cls}" style="width:${n / 27 * 100}%"></div></div><b>${n} · ${Math.round(n / 27 * 100)}%</b></div>`).join("");
+bars("probBars", [["Potholes & damaged roads", 19], ["Garbage accumulation", 16], ["Traffic & parking", 13], ["Unclean public places", 13], ["Drainage & sewage", 9], ["Water leakage & shortage", 8], ["Poor streetlights", 7], ["Irregular garbage collection", 5], ["Open manholes / footpaths", 4]]);
+bars("diffBars", [["Delays in resolving", 11], ["Not knowing whom to report", 11], ["Complicated procedures", 9], ["No proper response", 9], ["No way to track status", 6], ["Unaware of apps/helplines", 4]], "s");
+
+const BMC = {
+  init: {
+    kp: ["Municipal corporations & local authorities", "Government departments", "RWAs", "NGOs & CSR organisations", "Technology & IT providers", ["Local businesses to sponsor rewards", "cut"]],
+    ka: ["Developing the app & website", "Receiving & organising reports", "Checking reports for accuracy", "Location & status updates", "Coordinating with authorities", ["Running the citizen reward programme", "cut"]],
+    kr: ["App & website", "Developers & tech support", "GPS & cloud services", "Complaint database", "Support & operations team", "Relationships with authorities"],
+    vp: ["Easy reporting of civic problems", "Photo & video evidence", "GPS location sharing", "Unique complaint ID", "Status updates & follow-up", ["Rewards for verified contributions", "cut"], "Organised reports for authorities"],
+    cr: ["Notifications & updates", "Help & support", "Feedback after a report", ["Reward & coupon programme", "cut"], "Community awareness"],
+    ch: ["Mobile app", "Website", "Social media pages", "WhatsApp awareness campaigns", "Community meetings", "RWA & institutional partnerships"],
+    cs: ["Residents & citizens", "Commuters & working professionals", "RWAs", "Municipal bodies & departments", "NGOs & CSR organisations", ["Local businesses & sponsors", "cut"]],
+    co: ["App & website development", "Hosting & cloud", "Staff & tech support", "Marketing & awareness", "Maintenance & data security", ["Rewards & coupon costs", "cut"]],
+    rs: ["Subscriptions for institutional dashboards", "Government / institutional contracts", "CSR partnerships & grants", ["Sponsored advertisements", "cut"], ["Local business sponsorships", "cut"], "Paid aggregated analytics reports"]
+  },
+  rev: {
+    kp: ["GHMC ward offices & municipal departments", "RWAs & local citizen groups", "Civic NGOs & corporate CSR teams", ["Cloud, map & WhatsApp providers", "new"], ["University & social-impact incubators", "new"]],
+    ka: ["App, web & WhatsApp development", ["Routing complaints to the right department", "new"], ["Escalation & citizen verification", "new"], ["Ward-level pilot management", "new"], "Civic dashboard & reporting"],
+    kr: ["Tech stack: app, GPS/map APIs, cloud, dashboard", ["Department routing & escalation directory", "new"], ["Verified, hyper-local complaint data", "new"], "Student team; RWA & NGO network"],
+    vp: [["Citizens: report, track & verify in one place; closes only when the citizen confirms the fix", "new"], ["Municipalities: complete, located, de-duplicated complaints routed to the right department; ward hotspot dashboard", "new"], ["CSR & NGOs: verified local data on where to invest", "new"]],
+    cr: [["Citizens: automatic updates, escalation timers, reopen option", "new"], ["Municipalities: onboarding, ward-officer training, monthly reviews", "new"]],
+    ch: [["Citizens: app, WhatsApp reporting, RWA groups, local drives", "new"], ["Municipalities: direct pilot pitches, Smart City partnerships, incubators", "new"]],
+    cs: [["Users (B2C): residents, commuters, RWAs in GHMC wards", "new"], ["Paying (B2G): municipal corporations, ward offices, Smart City SPVs", "new"], ["Backers: CSR teams, civic NGOs, grant programmes", "new"]],
+    co: ["Technology: development, cloud, map APIs, notifications", ["Operations: pilot deployment, officer training, support", "new"], ["Growth: RWA outreach & onboarding", "new"]],
+    rs: [["Per-ward licence (B2G): dashboard, routing & analytics", "new"], "Smart City & innovation grants for pilots", "CSR sponsorship of wards or focus areas", "Anonymised, aggregated trend reports (no personal data)"]
+  }
+};
+const NAMES = { kp: "Key partners", ka: "Key activities", kr: "Key resources", vp: "Value propositions", cr: "Customer relationships", ch: "Channels", cs: "Customer segments", co: "Cost structure", rs: "Revenue streams" };
+function drawBmc(v) {
+  document.getElementById("bmc").innerHTML = Object.keys(NAMES).map(k =>
+    `<div class="${k}"><h4>${NAMES[k]}</h4><ul>${BMC[v][k].map(i => Array.isArray(i) ? `<li class="${i[1]}">${i[0]}</li>` : `<li>${i}</li>`).join("")}</ul></div>`).join("");
+  document.getElementById("bmcLegend").innerHTML = v === "rev" ? `<span class="new">Green = new or sharpened after validation</span>` : `<span class="cut">Struck through = dropped after validation</span>`;
+  document.querySelectorAll(".bmc-tabs button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+}
+document.querySelectorAll(".bmc-tabs button").forEach(b => b.onclick = () => drawBmc(b.dataset.v));
+drawBmc("rev");
+
+const $ = id => document.getElementById(id);
+const inr = v => "₹" + Math.round(v).toLocaleString("en-IN");
+const lakh = v => v >= 100000 ? "₹" + (v / 100000).toFixed(v % 100000 ? 2 : 0).replace(/\.?0+$/, "") + " L" : inr(v);
+const runCost = w => 12500 + 7500 * w;
+function econ() {
+  const w = +$("wards").value, p = +$("price").value, b = +$("build").value;
+  $("oW").textContent = w; $("oP").textContent = inr(p); $("oB").textContent = lakh(b);
+  const rev = w * p, cost = runCost(w), m = rev - cost;
+  $("kRev").textContent = lakh(rev); $("kCost").textContent = lakh(cost);
+  $("kPay").textContent = m > 0 ? (b / m < 1 ? "< 1 month" : (b / m).toFixed(1) + " months") : "never";
+  const max = Math.max(...Array.from({ length: 30 }, (_, i) => Math.max((i + 1) * p, runCost(i + 1))));
+  $("chart").innerHTML = Array.from({ length: 30 }, (_, i) => {
+    const n = i + 1;
+    return `<div class="col ${n === w ? "on" : ""}" title="${n} wards"><i class="r" style="height:${n * p / max * 100}%"></i><i class="c" style="height:${runCost(n) / max * 100}%"></i></div>`;
+  }).join("");
+  const be = p > 7500 ? Math.ceil(12500 / (p - 7500)) : null;
+  $("verdict").innerHTML = m >= 0
+    ? `At <b>${w} ward${w > 1 ? "s" : ""}</b> the platform earns <b>${inr(m)}</b> a month over running costs. Break-even at this price: <b>${be} ward${be > 1 ? "s" : ""}</b>.`
+    : `At this price the platform loses <b>${inr(-m)}</b> a month. ${be ? `It needs at least <b>${be} wards</b> to break even.` : "The licence doesn't cover the per-ward cost."}`;
+}
+["wards", "price", "build"].forEach(id => $(id).addEventListener("input", econ));
+econ();
+</script>
+</body>
+</html>

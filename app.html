@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live demo · NagarPulse Civic</title>
+<meta name="description" content="Clickable prototype of NagarPulse Civic: report a civic problem with photo and GPS, track it, and confirm the fix or reopen it. Ward office dashboard and RWA assisted reporting.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="mob-top">
+  <a class="brand" href="index.html">
+    <img class="brand-mark" src="img/mark.png" alt="NagarPulse Civic logo" width="240" height="240">
+    <span class="brand-name">Nagar<b>Pulse</b> Civic<small>Demo · Jalpally ward</small></span>
+  </a>
+  <button id="menuBtn" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+<div class="app-shell">
+  <aside class="side" id="side">
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="img/mark.png" alt="NagarPulse Civic logo" width="240" height="240">
+      <span class="brand-name">Nagar<b>Pulse</b> Civic<small>Demo · Jalpally ward</small></span>
+    </a>
+    <div class="role-switch" role="tablist" aria-label="View as">
+      <button data-role="citizen">Resident</button>
+      <button data-role="ward">Ward office</button>
+      <button data-role="rwa">RWA</button>
+    </div>
+    <nav id="navList"></nav>
+    <div class="side-foot">
+      <div class="clock">
+        <b id="clockLbl"></b>
+        <span style="color:rgba(255,255,255,.65)">Demo clock: jump ahead to see escalation timers fire.</span>
+        <div class="row" style="gap:6px"><button data-adv="6">+6 hours</button><button data-adv="24">+1 day</button><button data-adv="72">+3 days</button></div>
+      </div>
+      <div class="demo-banner"><b>Demo prototype.</b> Sample data, saved only in this browser. Not connected to GHMC or MyCURE.</div>
+      <button class="link" id="resetBtn">↺ Reset demo data</button>
+      <a href="index.html">← Back to venture overview</a>
+    </div>
+  </aside>
+  <main class="main" id="main"></main>
+</div>
+<div id="layer"></div>
+<button class="btn btn-saffron btn-sm guide-btn" id="guideBtn">▶ Demo walkthrough</button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
